@@ -24,7 +24,7 @@ A modern desktop application for local audio-to-text transcription using the **W
 
 ## 📸 Screenshots
 
-*(Add a screenshot of your application here. Take a clean capture of the main window and save it in your project folder, e.g., `assets/preview.png`)*
+<img width="1536" height="815" alt="Снимок экрана 2026-07-04 133518" src="https://github.com/user-attachments/assets/92dba515-d138-422e-99ea-db248fb77473" />
 
 ---
 
