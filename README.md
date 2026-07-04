@@ -1,4 +1,3 @@
-# ConvertorMP3toTXT
 
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue.svg?style=for-the-badge&logo=python&logoColor=white)
@@ -6,57 +5,56 @@
 ![CustomTkinter](https://img.shields.io/badge/UI-CustomTkinter-28a745.svg?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-success.svg?style=for-the-badge)
 
-Современное десктопное приложение для локальной транскрибации аудио в текст с использованием нейросети **Whisper (OpenAI)** и встроенным переводчиком. Проект отличается премиальным темным интерфейсом (Tokyo Night aesthetic) и плавной анимацией взаимодействия.
+A modern desktop application for local audio-to-text transcription using the **Whisper (OpenAI)** neural network and a built-in translator. The project features a premium dark interface (Tokyo Night aesthetic) and smooth interaction animations.
 
-> **Примечание:** Вся обработка аудио (Speech-to-Text) происходит полностью **офлайн** на вашем компьютере, гарантируя 100% конфиденциальность данных.
-
----
-
-## ✨ Ключевые возможности
-
-* 🎙️ **Высокоточная транскрибация:** Распознавание речи на множестве языков с помощью модели Whisper.
-* 🌍 **Встроенный переводчик:** Мгновенный перевод полученного текста (используется Google Translate API без ограничений).
-* 🎨 **Premium UI/UX:** Кастомный темный интерфейс, плавные микро-интеракции, HUD-счетчики слов и символов.
-* 🧠 **Умный прогресс:** Индикация процесса дешифровки и таймер реального времени.
-* 💾 **Быстрый экспорт:** Сохранение результата в `.txt` или копирование в буфер обмена одним кликом.
-* ⚡ **Оптимизация под CPU:** Использование легковесной версии PyTorch для стабильной работы на процессорах без мощных видеокарт.
+> **Note:** All audio processing (Speech-to-Text) happens completely **offline** on your local machine, ensuring 100% data privacy.
 
 ---
 
-## 📸 Скриншоты интерфейса
+## ✨ Key Features
 
-<img width="1536" height="815" alt="image" src="https://github.com/user-attachments/assets/13b4a135-448c-44d3-96f9-5d6546f4f694" />
-
-
----
-
-## 🛠️ Технологический стек
-
-* **Язык:** Python 3.11
-* **ИИ Ядро:** `openai-whisper` + `torch` (CPU-only)
-* **Графика:** `customtkinter`
-* **Перевод:** `deep-translator`
-* **Сборка:** `pyinstaller`
+* 🎙️ **High-Accuracy Transcription:** Speech recognition across multiple languages powered by the Whisper model.
+* 🌍 **Built-in Translator:** Instant translation of the generated text (utilizing the Google Translate API with no limits).
+* 🎨 **Premium UI/UX:** Custom dark interface, smooth micro-interactions, and real-time HUD word/character counters.
+* 🧠 **Smart Progress Tracking:** Visual decryption progress and a real-time elapsed timer.
+* 💾 **Quick Export:** Save results directly to a `.txt` file or copy to the clipboard with a single click.
+* ⚡ **CPU Optimized:** Uses a lightweight CPU-only version of PyTorch for stable and fast performance on machines without dedicated GPUs.
 
 ---
 
-## 🚀 Установка и запуск (Для разработчиков)
+## 📸 Screenshots
 
-Если вы хотите запустить проект из исходного кода или внести изменения:
+*(Add a screenshot of your application here. Take a clean capture of the main window and save it in your project folder, e.g., `assets/preview.png`)*
 
-### 1. Системные требования
-Для работы Whisper на вашем компьютере должна быть установлена утилита **FFmpeg**.
-* Windows (через терминал): `winget install ffmpeg`
-* MacOS: `brew install ffmpeg`
+---
 
-### 2. Клонирование и настройка среды
-Рекомендуется использовать **Python 3.11** для избежания конфликтов с C++ драйверами нейросетей.
+## 🛠️ Tech Stack
+
+* **Language:** Python 3.11
+* **AI Core:** `openai-whisper` + `torch` (CPU-only)
+* **GUI Framework:** `customtkinter`
+* **Translation:** `deep-translator`
+* **Build Tool:** `pyinstaller`
+
+---
+
+## 🚀 Installation and Setup (For Developers)
+
+If you want to run the project from source or contribute:
+
+### 1. System Requirements
+To run Whisper locally, you must have **FFmpeg** installed on your system.
+* **Windows** (via terminal): `winget install ffmpeg`
+* **MacOS**: `brew install ffmpeg`
+
+### 2. Clone & Environment Setup
+It is highly recommended to use **Python 3.11** to avoid compatibility issues with C++ ML drivers.
 
 ```bash
-# Клонируем репозиторий
-git clone [https://github.com/ВАШ_НИК/ConvertorMP3.git](https://github.com/ВАШ_НИК/ConvertorMP3.git)
+# Clone the repository
+git clone [https://github.com/YOUR_USERNAME/ConvertorMP3.git](https://github.com/YOUR_USERNAME/ConvertorMP3.git)
 cd ConvertorMP3
 
-# Создаем и активируем виртуальное окружение
+# Create and activate a virtual environment
 py -3.11 -m venv venv
-.\venv\Scripts\activate  # Для Windows
+.\venv\Scripts\activate  # For Windows
